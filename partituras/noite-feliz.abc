@@ -1,0 +1,17 @@
+X:1
+T:Noite feliz
+C:Franz Xaver Gruber
+S:Franz Xaver Gruber (1787-1863), "Stille Nacht" (1818); domínio público; só a melodia
+Z:Transcrição LittleRevive, 2026; notas conferidas em 2026-12-22 com a partitura do artigo "Silent Night" da Wikipédia (en)
+M:3/4
+L:1/8
+Q:1/4=80
+%%license CC0-1.0
+%%tags natal classicos silent night stille nacht
+K:C
+G3 A G2 | E4 z2 | G3 A G2 | E4 z2 |
+d3 ^c d2 | B4 z2 | c3 B c2 | G4 z2 |
+A4 A2 | c3 B A2 | G3 A G2 | E4 z2 |
+A4 A2 | c3 B A2 | G3 A G2 | E4 z2 |
+B3 B B2 | d3 c B2 | c6 | e4 z2 |
+c3 G E2 | G3 F D2 | C6- | C4 z2 |]
