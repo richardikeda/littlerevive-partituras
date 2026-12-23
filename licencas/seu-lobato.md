@@ -2,6 +2,7 @@
 
 - **Partitura:** [seu-lobato.abc](../partituras/seu-lobato.abc)
 - **Quem compôs:** Tradicional (Estados Unidos)
+- **Nível:** Fácil
 - **De onde vem a música:** Melodia tradicional "Old MacDonald Had a Farm", domínio público
 - **Quem escreveu a partitura:** Transcrição LittleRevive, 2026; notas conferidas em 2026-12-23 com a partitura do artigo "Old MacDonald Had a Farm" da Wikipédia (fr)
 - **Onde as notas foram conferidas:** https://fr.wikipedia.org/w/index.php?oldid=242243766

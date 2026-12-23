@@ -1,0 +1,17 @@
+X:1
+T:O Pianista Virtuoso: exercício n. 2
+C:Charles-Louis Hanon
+S:C.-L. Hanon (1819-1900), O Pianista Virtuoso, mão direita; domínio público; edição de Steve Taylor e Javier Ruiz-Alma (Mutopia), CC BY-SA 4.0
+Z:Steve Taylor e Javier Ruiz-Alma, Mutopia n. 2037; convertida para ABC pelo LittleRevive e conferida com o MIDI da edição em 2026-12-23
+M:2/4
+L:1/16
+Q:1/4=66
+%%license CC-BY-SA-4.0
+%%tags estudo piano dedos tecnica hanon
+K:C
+C,E,A,G, F,G,F,E, | D,F,B,A, G,A,G,F, | E,G,CB, A,B,A,G, | F,A,DC B,CB,A, |
+G,B,ED CDCB, | A,CFE DEDC | B,DGF EFED | CEAG FGFE | DFBA GAGF |
+EGcB ABAG | FAdc BcBA | GBed cdcB | Acfe dedc | Bdgf efed | gdBc dcde |
+fcAB cBcd | eBGA BABc | dAFG AGAB | cGEF GFGA | BFDE FEFG | AECD EDEF |
+GDB,C DCDE | FCA,B, CB,CD | EB,G,A, B,A,B,C | DA,F,G, A,G,A,B, |
+CG,E,F, G,F,G,A, | B,F,D,E, F,E,F,G, | A,E,C,D, E,D,E,F, :| C,8 |]

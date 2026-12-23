@@ -1,0 +1,39 @@
+X:1
+T:Suíte n. 3 para violoncelo: Courante
+C:Johann Sebastian Bach
+S:J. S. Bach (1685-1750), Suíte n. 3 para violoncelo, BWV 1009; dos acordes, só a nota principal; domínio público
+Z:Stelios Samelis, Mutopia n. 890; convertida para ABC pelo LittleRevive e conferida com o MIDI da edição em 2026-12-23
+M:3/4
+L:1/16
+Q:1/4=120
+%%license CC0-1.0
+%%tags classicos bach barroco violoncelo suite danca
+K:C clef=bass
+C2 | C2G,2 E,2C,2 G,,2E,,2 | C,,2C2 D2C2 B,2C2 | D2B,2 G,2D,2 B,,2G,,2 |
+F,,2D2 C2B,2 A,2G,2 | C2B,2 A,2G,2 F,2E,2 | F,2D,2 G,,2A,2 G,2F,2 |
+E,2D,2 C,2B,,2 C,2G,,2 | C,,6C,D, E,2^F,2 | B,,2D,2 G,2A,2 B,2C2 |
+^G,2D2 E,2D2 C2B,2 | C2B,2 A,2^G,2 A,2E,2 | C,2D,2 E,2C,2 A,,2G,,2 |
+^F,,2A,,2 D,2E,2 ^F,2G,2 | A,2^F,2 D,2C2 B,2A,2 | B,2A,2 G,2^F,2 G,2D,2 |
+B,,2C,2 D,2B,,2 G,,2F,,2 | E,,2G,2 A,2G,2 ^F,2G,2 | C,2D,2 C,2B,,2 A,,2G,,2 |
+^F,,2A,2 B,2A,2 G,2A,2 | C,2E,2 D,2C,2 B,,2A,,2 | G,,2B,2 C2B,2 E,2B,2 |
+A,,2C2 D2C2 ^F,2C2 | B,,2D2 E2D2 C2B,2 | A,2G,2 F,2E,2 F,2D,2 |
+C,,2F,2 E,2D,2 E,2C,2 | B,,2C,2 D,2E,2 ^F,2G,2 | A,,2D,2 E,2^F,2 G,2A,2 |
+G,,2E,2 ^F,2G,2 A,2B,2 | D,,2C2 A,2C2 ^F,2C2 | D,2C2 A,2C2 ^F,2C2 |
+D,2_B,2 G,2B,2 ^F,2B,2 | D,2_B,2 G,2B,2 ^F,2B,2 | _E,2A,2 G,2A,2 ^F,2A,2 |
+_E,2A,2 G,2A,2 ^F,2A,2 | C2A,2 ^F,2D,2 A,,2^F,,2 | D,,6D,2 ^F,2A,2 |
+B,2C2 D2A,2 B,2G,2 | A,2B,2 C2G,2 A,2^F,2 | G,2D,2 E,2C,2 A,,2^F,2 |
+G,,8 z2 :|: D2 | D2B,2 G,2D,2 B,,2D,2 | F,2D,2 B,,2A,,2 B,,2G,,2 |
+C,,2F,2 E,2D,2 E,2G,2 | C2D2 E2B,2 C2A,2 | F,2G,2 A,2E,2 F,2D,2 |
+B,,2A,2 B,2C2 D2B,2 | ^G,2^F,2 G,2A,2 B,2G,2 | E,2B,2 ^G,2E,2 E2D,2 |
+C,2A,2 E,2C,2 B,,2G,2 | A,,2F,2 C,2A,,2 G,,2E,2 | F,,2D,2 A,,2F,,2 E,,2C,2 |
+D,,2C2 B,2C2 D2^G,2 | C,,2E2 D2C2 B,2A,2 | E,2D2 C2B,2 A,2^G,2 |
+A,2E,2 D,2C,2 D,2E,2 | A,,6A,B, CB,CA, | G,2E,2 C,2E,2 G,2_B,2 |
+E,,2D2 C2_B,2 A,2G,2 | A,2F,2 E,2F,2 C,2F,2 | A,,2C,2 F,,2A,2 G,2A,2 |
+_B,2A,2 G,2F,2 E,2G,2 | ^C,2E,2 G,,2_B,,2 A,,2G,,2 | F,,2E,,2 F,,2G,,2 A,,2F,,2 |
+D,,2F,,2 A,,2D,2 E,2F,2 | ^G,,2F,2 E,2D,2 C,2B,,2 | A,,2C,2 F,2A,2 F,2D,2 |
+B,,2A,2 G,2F,2 E,2D,2 | C,2E,2 A,2C2 A,2F,2 | D,2C2 B,2A,2 G,2F,2 |
+E,2G,2 C2E2 C2A,2 | F,2E2 D2C2 B,2A,2 | B,2D2 B,2G,2 D,2B,,2 |
+G,,2F,2 D,2F,2 B,,2F,2 | G,,2F,2 D,2F,2 B,,2F,2 | G,,2_E,2 C,2E,2 B,,2E,2 |
+G,,2_E,2 C,2E,2 B,,2E,2 | _A,,2D,2 C,2D,2 B,,2D,2 | _A,,2D,2 C,2D,2 B,,2D,2 |
+F,2G,,2 B,,2D,2 F,2B,2 | D6C2 B,2A,2 | G,2F,2 E,2G,2 F,2D,2 | E,2D,2 C,2E,2 D,2B,,2 |
+C,2G,2 A,2F,2 D,2B,2 | C8 z2 :|

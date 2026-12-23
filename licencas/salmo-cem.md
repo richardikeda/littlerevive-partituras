@@ -2,6 +2,7 @@
 
 - **Partitura:** [salmo-cem.abc](../partituras/salmo-cem.abc)
 - **Quem compôs:** Louis Bourgeois
+- **Nível:** Iniciante
 - **De onde vem a música:** Louis Bourgeois (c. 1510-1559), Saltério de Genebra (1551); domínio público
 - **Quem escreveu a partitura:** Transcrição LittleRevive, 2026; notas conferidas em 2026-12-22 com a partitura do artigo "Old 100th" da Wikipédia (en)
 - **Onde as notas foram conferidas:** https://en.wikipedia.org/w/index.php?oldid=1383337417

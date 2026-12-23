@@ -2,6 +2,7 @@
 
 - **Partitura:** [o-pinheirinho.abc](../partituras/o-pinheirinho.abc)
 - **Quem compôs:** Tradicional (Alemanha)
+- **Nível:** Fácil
 - **De onde vem a música:** Melodia tradicional alemã (século XVI), começo, domínio público
 - **Quem escreveu a partitura:** Transcrição LittleRevive, 2026; notas conferidas em 2026-12-22 com a partitura do artigo "O Tannenbaum" da Wikipédia (en)
 - **Onde as notas foram conferidas:** https://en.wikipedia.org/w/index.php?oldid=1390506389

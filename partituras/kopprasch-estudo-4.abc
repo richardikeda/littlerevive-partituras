@@ -1,0 +1,17 @@
+X:1
+T:Estudo n. 4 para trompa
+C:Georg Kopprasch
+S:G. Kopprasch (c. 1800 a c. 1850), 60 Estudos, op. 6 (c. 1832); domínio público; edição de Jay Anderson (Mutopia), CC BY-SA 4.0
+Z:Jay Anderson, Mutopia n. 1186; convertida para ABC pelo LittleRevive e conferida com o MIDI da edição em 2026-12-23
+M:4/4
+L:1/16
+Q:1/4=100
+%%license CC-BY-SA-4.0
+%%tags estudo trompa metais tecnica
+K:C
+C2DE FGAB cBAG FEDC | D2EF GABc dcBA GFED | E2FG ABcd edcB AGFE |
+F2GA Bcde fedc BAGF | G2AB cdef gfed cBAG | A2Bc defg a2z2 ^F,4 |
+E,gfe dcBA Gedc BAGF | EcBA GFED C4 z4 :|: c2BA GFED CDEF GABc |
+d2cB AGFE DEFG ABcd | e2dc BAGF EFGA Bcde | f2ed cBAG FGAB cdef |
+g2fe dcBA GABc defg | a4 zgfe dcBA GFED | C2DE FGAB c2BA GFED |
+C2B,A, G,F,E,D, C,4 z4 :|

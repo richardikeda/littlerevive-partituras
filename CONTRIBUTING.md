@@ -14,12 +14,12 @@
    | `S:` | de onde vem a música e por que ela é livre |
    | `Z:` | quem fez a transcrição e com qual partitura ela foi conferida |
    | `%%license` | `CC0-1.0`, `PD`, `CC-BY-4.0` ou `CC-BY-SA-4.0` |
-   | `%%tags` | palavras para a busca, sem acentos |
+   | `%%tags` | palavras para a busca, sem acentos; também escolhem o tema, como `brasil`, `natal`, `classicos` ou `exercicio` |
 
 4. Se a partitura usada na conferência está na internet, ponha o endereço em
    `fontes.tsv`.
-5. Rode `python3 ferramentas/conferir.py`. Ele cria a ficha da licença e
-   atualiza a lista.
+5. Rode `python3 ferramentas/conferir.py`. Ele cria a ficha da licença,
+   calcula o nível e atualiza as listas.
 6. Abra um pull request.
 
 Não aceitamos músicas protegidas, licenças que proíbem uso comercial ou

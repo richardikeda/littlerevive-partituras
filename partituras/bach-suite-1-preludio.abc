@@ -1,0 +1,32 @@
+X:1
+T:Suíte n. 1 para violoncelo: Prelúdio
+C:Johann Sebastian Bach
+S:J. S. Bach (1685-1750), Suíte n. 1 para violoncelo, BWV 1007; dos acordes, só a nota principal; domínio público
+Z:Andreas Scherer, Mutopia n. 517; convertida para ABC pelo LittleRevive e conferida com o MIDI da edição em 2026-12-23
+M:4/4
+L:1/16
+Q:1/4=66
+%%license CC0-1.0
+%%tags classicos bach barroco violoncelo suite preludio
+K:G clef=bass
+G,,D,B,A, B,D,B,D, G,,D,B,A, B,D,B,D, | G,,E,CB, CE,CE, G,,E,CB, CE,CE, |
+G,,F,CB, CF,CF, G,,F,CB, CF,CF, | G,,G,B,A, B,G,B,G, G,,G,B,A, B,G,B,F, |
+G,,E,B,A, B,G,F,G, E,G,F,G, B,,D,^C,B,, | ^C,G,A,G, A,G,A,G, C,G,A,G, A,G,A,G, |
+F,A,D^C DA,G,A, F,A,G,A, D,F,E,D, | E,,B,,G,F, G,B,,G,B,, E,,B,,G,F, G,B,,G,B,, |
+E,,^C,D,E, D,C,B,,A,, G,F,E,D ^CB,A,G, | F,E,D,D A,DF,A, D,E,F,A, G,F,E,D, |
+^G,D,=F,E, F,D,G,D, B,D,F,E, F,D,G,D, | C,E,A,B, CA,E,D, C,E,A,B, CA,F,E, |
+^D,F,D,F, A,F,A,F, D,F,D,F, A,F,A,F, | G,F,E,G, F,G,A,F, G,F,E,D, C,B,,A,,G,, |
+F,,C,D,C, D,C,D,C, F,,C,D,C, D,C,D,C, | G,,B,,=F,E, F,B,,F,B,, G,,B,,F,E, F,B,,F,B,, |
+G,,C,E,D, E,C,E,C, G,,C,E,D, E,C,E,C, | G,,F,CB, CF,CF, G,,F,CB, CF,CF, |
+G,,D,B,A, B,G,F,E, D,C,B,,A,, G,,F,,E,,D,, | ^C,,A,,E,F, G,E,F,G, C,,A,,E,F, G,E,F,G, |
+C,,A,,D,E, F,D,E,F, C,,A,,D,E, F,D,E,F, | C,,A,,D,F, A,^CD2- DA,,B,,=C, D,E,F,G, |
+A,F,D,E, F,G,A,B, CA,F,G, A,B,CD | _ED^CD D=CB,C CA,F,=E, D,A,,B,,C, |
+D,,A,,D,F, A,B,CA, B,G,D,C, B,,G,,A,,B,, | D,,G,,B,,D, G,A,B,G, ^C_B,A,B, B,A,^G,A, |
+A,G,F,G, G,E,^C,B,, A,,C,E,G, A,^CDC | DA,F,E, F,A,D,F, A,,D,^C,B,, A,,G,,F,,E,, |
+D,,2CB, A,G,F,E, D,CB,A, G,F,E,D, | C,B,A,G, F,E,D,C, B,,A,G,F, E,D,C,B,, |
+A,,G,F,E, F,A,D,A, E,A,F,A, G,A,E,A, | F,A,D,A, G,A,E,A, F,A,D,A, G,A,E,A, |
+F,A,D,A, E,A,F,A, G,A,A,A, B,A,D,A, | A,A,B,A, CA,D,A, B,A,CA, DA,B,A, |
+CA,B,A, CA,A,A, B,A,A,A, B,A,G,A, | A,A,G,A, A,A,F,A, G,A,F,A, G,A,E,A, |
+F,A,D,E, =F,D,^F,D, G,D,^G,D, A,D,_B,D, | B,D,CD, ^CD,DD, _ED,=ED, =FD,^FD, |
+GB,D,B, GB,GB, GB,D,B, GB,GB, | GA,D,A, GA,GA, GA,D,A, GA,GA, |
+FCD,C FCFC FCD,C FCFC | G16 |]

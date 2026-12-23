@@ -1,0 +1,43 @@
+X:1
+T:Suíte n. 3 para violoncelo: Prelúdio
+C:Johann Sebastian Bach
+S:J. S. Bach (1685-1750), Suíte n. 3 para violoncelo, BWV 1009; dos acordes, só a nota principal; domínio público
+Z:Stelios Samelis, Mutopia n. 890; convertida para ABC pelo LittleRevive e conferida com o MIDI da edição em 2026-12-23
+M:3/4
+L:1/16
+Q:1/4=76
+%%license CC0-1.0
+%%tags classicos bach barroco violoncelo suite preludio
+K:C clef=bass
+C2B,A, G,F,E,D, C,G,,E,,G,, | C,,4- C,,D,,E,,F,, G,,A,,B,,C, |
+D,C,B,,A,, G,,A,,B,,C, D,E,F,D, | E,F,E,D, C,D,E,F, G,A,B,C | DCB,A, G,A,B,C DEFD |
+EFED CCB,A, G,F,E,D, | C,B,CD EDCB, A,CG,C | ^F,E,F,G, A,G,F,E, D,F,C,F, |
+B,,A,B,C DCB,A, G,B,^F,B, | E,D,E,^F, G,F,E,D, C,E,B,,E, | A,,G,A,B, CB,A,G, ^F,A,E,A, |
+D,C,D,E, ^F,E,D,C, B,,D,A,,D, | G,,D,E,^F, G,A,B,C DCB,A, | B,CDC B,A,G,A, B,A,G,F, |
+E,G,E,^C, A,,B,,C,D, E,F,G,E, | F,DA,F, D,E,F,G, A,B,CA, | B,DB,^G, E,^F,G,A, B,CDB, |
+CDCB, A,F,E,D, C,B,,A,,G,, | F,,A,,B,,^C, D,E,F,D, B,^G,A,D, |
+E,,B,,D,A, ^G,B,E,G, B,DCG, | A,^D,A,B, A,D,A,B, A,D,A,B, | CE,A,B, CE,A,B, CE,B,C |
+DE,B,C DE,B,C DB,^G,^F, | E,CA,^G, A,CA,G, A,CA,^F, | ^D,CA,^G, A,CA,G, A,CA,F, |
+D,B,^G,^F, G,B,=F,E, F,B,E,D, | C,A,,C,E, C,A,,C,E, A,CA,E, | C,A,,C,E, C,A,,C,E, A,CA,F, |
+D,B,,D,G, D,B,,D,G, B,DB,G, | F,B,,F,G, F,B,,F,G, F,DB,G, | E,C,E,G, E,C,E,G, _B,DB,G, |
+E,C,E,G, E,C,E,G, C_B,A,G, | A,F,E,F, G,A,B,C DA,F,D, | G,E,D,E, F,G,A,B, CG,E,C, |
+F,D,F,G, F,D,F,G, F,C,F,G, | F,B,,F,G, F,A,,F,G, F,G,,F,G, | E,G,,C,,G,, E,G,,C,,G,, E,D,C,B,, |
+A,,E,CE, A,,E,CE, A,,G,F,E, | F,A,,D,,A,, F,A,,D,,A,, F,E,D,C, |
+B,,^F,DF, B,,F,DF, B,,A,G,F, | G,B,,E,,B,, G,B,,E,,B,, G,F,E,D, |
+C,G,EG, C,G,EG, C,_B,A,G, | A,C,F,,C, A,C,F,,C, A,G,F,E, | D,A,FA, D,A,FA, D,A,B,C |
+G,,B,FB, G,,B,FB, G,,B,FB, | G,,CEC G,,CEC G,,CEC | G,,CDC G,,B,DB, G,,A,DA, |
+G,,B,DB, G,,B,GB, G,,B,DB, | G,,B,CB, G,,A,CA, G,,G,CG, | G,,A,CA, G,,A,FA, G,,A,CA, |
+G,,A,B,A, G,,G,B,G, G,,F,B,F, | G,,G,B,G, G,,G,EG, G,,G,B,G, |
+G,,G,A,G, G,,F,A,F, G,,E,A,E, | G,,F,A,F, G,,F,DF, G,,F,A,F, |
+G,,F,B,F, G,,F,DF, G,,F,B,F, | G,,E,CE, G,,E,EE, G,,E,CE, | G,,F,B,F, G,,F,DF, G,,F,B,F, |
+G,,_E,CE, G,,E,_EE, G,,E,CE, | G,,^F,CF, G,,D,CD, G,,E,CE, | G,,^F,CF, G,,E,CE, G,,F,CF, |
+G,,G,B,A, G,F,E,D, G,E,G,D, | G,^C,G,A, G,C,G,A, G,C,G,A, | F,D,A,G, F,E,D,C, F,D,F,C, |
+F,B,,F,G, F,B,,F,G, F,B,,F,G, | E,C,G,F, E,D,C,B,, C,A,,C,G,, |
+C,^F,,C,D, C,F,,C,D, C,F,,C,D, | B,,G,,B,,D, B,,G,,B,,D, B,,F,,B,,D, |
+_B,,E,,B,,C, B,,E,,B,,C, B,,E,,B,,C, | A,,F,,A,,C, A,,F,,A,,C, A,,E,,A,,C, |
+B,,D,,B,,F, B,,D,,B,,F, B,,D,,B,,F, | E,C,,D,,E,, F,,G,,A,,B,, C,D,E,F, |
+G,E,C,D, E,F,G,A, _B,A,B,G, | A,F,D,E, F,G,A,B, CB,CA, | B,G,E,F, G,A,B,C DCDB, |
+CA,F,G, A,B,CD EDEC | B,A,B,G, F,E,F,D, B,,A,,B,,G,, | B,4 z4 z4 |
+E,,CB,A, G,F,E,D, C,G,,E,,G,, | A,4 z4 z4 | B,4 z4 z4 | C4 C4 B,4 |
+C4- CE,CD CE,CD | _B,4- B,E,B,C B,E,B,C | A,4- A,F,E,F, A,F,E,F, |
+B,4- B,CB,C B,CB,C | B,12 | C2B,A, G,F,E,D, C,G,,E,,G,, | C4 z4 z4 |]

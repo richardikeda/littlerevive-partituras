@@ -1,0 +1,38 @@
+X:1
+T:Sonata n. 3 para violino: Allegro assai
+C:Johann Sebastian Bach
+S:J. S. Bach (1685-1750), BWV 1005; dos acordes, só a nota principal; domínio público; edição de Hajo Dezelski (Mutopia), CC BY-SA 4.0
+Z:Hajo Dezelski, Mutopia n. 1468; convertida para ABC pelo LittleRevive e conferida com o MIDI da edição em 2026-12-23
+M:3/4
+L:1/16
+Q:1/4=96
+%%license CC-BY-SA-4.0
+%%tags classicos bach barroco violino sonata allegro
+K:C
+cdef g2c2 dcBA | GABc defa gfed | cdef g2c2 dcBA | GABd cBAG FEFD |
+EcBc dcBc gcBc | Ecgc ac_bc acgc | FcBc dcBc acBc | Fcac FcEc FcDc |
+EcBc dcBc gcBc | Ecgc ac_bc acgc | FcBc dcBc acBc | Fcac FcEc FcDc |
+EcBc gcBc AcBc | DcBc fcBc GcBc | CDEF Gcde fedc | dcBA G2d2 FEFD |
+EGAB c2g2 _BABG | AB^c_b gfed c=BAG | FEDE F2d2 AGFE | DCB,C DAFE DCB,A, |
+G,FED G,EDC G,GFE | DB,A,G, FB,A,G, DCB,A, | G,FED G,EDC G,GFE |
+DB,A,G, GB,A,G, DCB,A, | G,FEF BFEF dFEF | G,EdE cEBE cEG,E | A,G^FG ^cGFG eGFG |
+A,^FeF dF^cF dFA,F | DcBc dcBc acBc | Dcac Baca BaAa | DBAB cBAB aBAB |
+DBgB AgBg ^cgdg | D^cBc dcBc gcBc | D^cgc egcg Agcg | Ddge ^fdge fdge |
+^fede fgab c'bc'a | dc'_ba dbag dd'c'b | a^fed c'fed agfe | dc_BA dBAG _edcB |
+A^FED cFED ^fdef | ga_bc' d'2g2 bag^f | gdcB dcBA G4 :|: GABc d2G2 AG^FE |
+DE^FG ABce dcBA | GABc d2G2 AG^FE | DE^FA GFED CB,CA, | B,G^FG AGFG dGFG |
+B,GdG eGfG eGdG | CG^FG AGFG eGFG | CGeG CGB,G CGA,G | B,G^FG AGFG dGFG |
+B,GdG eGfG eGdG | CG^FG AGFG eGFG | CGeG CGDG EGDG | ^CA^GA BAGA eAGA |
+^CAeA fAgA fAeA | DA^GA BAGA fAGA | DAfA DA^CA DAB,A | ^CA^GA BAGA eAGA |
+^CAeA fAgA fAeA | DA^GA BAGA fAGA | DAfA DAEA FADA | GA_Bc d2_b2 FEFD |
+EGAB cdef ga_bg | agfe f2a2 EDEC | DFGA _Bcde fgaf | gfed ^cdeA GFGE |
+AGFE DEFC _B,A,B,G, | A,GFE A,FED A,AGF | E^CB,A, GCB,A, EDCB, |
+A,GFE A,FED A,AGF | E^CB,A, ACB,A, EDCB, | A,G^FG ^cGFG eGFG |
+A,FeF dF^cF dFA,F | ^G,FEF BFEF dFEF | ^G,FdF G,EDE CEB,E | A,E^F^G ABcA cBAG |
+AcBA edcB AGFE | FAB^c defd fed=c | gdcB dcBA GFED | EGAB cdef gedc |
+ac_BA cBAG FEDC | DFGA Bcde fedc | bfed cBAG FEFD | EGDG EGcG eGcG |
+BdAd Bdgd bdgd | egdg cgBg Agag | ^fede fgab c'd'e'^f' | g'd'bd' gd'ad' bd'gd' |
+f'd'bd' gd'ad' bd'gd' | e'c'bc' gc'e'c' g'c'e'c' | d'bab gbd'b g'bd'b |
+Agc'b ac'gc' ^fc'ec' | Dcag ^faea daca | Bdg^f gdec dBcA | BGcA BGcA BGdB |
+Gf_ed Gedc Ggfe | dBAG fBAG dcBA | GF_ED GEDC ^G=GFE | DB,A,G, FB,A,G, BGAB |
+cdef g2c2 edcB | cGFE GFED C4 :|

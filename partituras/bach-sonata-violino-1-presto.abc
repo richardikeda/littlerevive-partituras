@@ -1,0 +1,32 @@
+X:1
+T:Sonata n. 1 para violino: Presto
+C:Johann Sebastian Bach
+S:J. S. Bach (1685-1750), BWV 1001; dos acordes, só a nota principal; domínio público; edição de Hajo Dezelski (Mutopia), CC BY-SA 4.0
+Z:Hajo Dezelski, Mutopia n. 1439; convertida para ABC pelo LittleRevive e conferida com o MIDI da edição em 2026-12-23
+M:3/8
+L:1/16
+Q:1/4=92
+%%license CC-BY-SA-4.0
+%%tags classicos bach barroco violino sonata presto
+K:Dm
+gbgdgd | BdBGBG | DGDB,DB, | G,B,DGBd | gdcBAG | ^FDFAd^f | a_edcBA |
+GDGBdg | bg_eceg | afdBdf | g_ecAce | Dg^fgac | GcBcdF | CfefgB |
+FBABc_E | B,_edef_A | _EB,EGEG | cGc_ece | FCFAFA | dAdfdf | GDGBGB |
+_eBegeg | AFAcAc | fcfafa | Bcdbab | cd_ebab | d_efbab | _efgbab |
+Ac_egfe | dB_eBf_A | GABDCA | B,DCB,A,G, | A,G^FEDc | BAGfed |
+^cbagfe | fdgdac | Bagfed | ecfcgB | Agfed^c | dBeBfA | Gfed^c=B |
+^cAdAeG | FdBGEc | DBGECA | B,GE^CA,F | G,FED^C=B, | A,D^CEDF |
+A,EDFEG | A,FEGFA | B,G^FAGB | ^CBAGFE | FDFAdf | adA2^c2 | d6 :|:
+DA,D^FDF | A^FAdAd | ^fdfafa | d'a^fdA^F | DE^FGAB | c_ecAcA |
+^FDFAdc | BdBGDB, | G,A,B,CD_E | F^GFDFD | =B,G,B,DGF | _ECEGcd |
+_ec^GFGc | dBG_EGB | c^GFDFG | G,c=BcdF | Cf_efgB | FB^GBc_E |
+B,_edef_A | _E_AGAB_D | _A,CF_AGF | =B,DF_AGF | CEF_AGF | DF=BcdF |
+_EGcd_ec | _agf_edc | gd_ecG=B | CF_EDCB, | A,CFCFA | FAcAc_e |
+c_eagfe | dcBcde | ^fac'afa | ^fcfcAc | A^FAFDc | BGBGEd | cAcA^F_e |
+dBdBGf | _ececAg | ^fdefga | bdgbc_e | afdBdf | gB_egAc | fdBGBd |
+_eGceFA | dBGEGB | cABG^FA | DE^FGAB | c_edg^fb | ag^fedc | B_edBcA |
+FdcABG | _EcBGA^F | DBA^FG_E | CAGE^FD | B,dcBAG | _edcbag | ^fgad_ec |
+F=Bd_AGF | EGcegB | _EAcGFE | DFBdf_A | G_eBG_ED | C_ecBAG | ^FdAFDC |
+B,dBAGF | ECGB,A,G | ^FDACB,A | G_EBDCB | AFc_EDc | BGdFEd | cA_eG^Fe |
+dBgBAc | BG^FADC | B,G^FAGB | CAGBAc | DBAcBd | _Ec=Bdc_e | ^F_edcBA |
+Bdgbgd | BGD2^f2 | g6 :|

@@ -1,0 +1,25 @@
+X:1
+T:Suíte n. 1 para violoncelo: Courante
+C:Johann Sebastian Bach
+S:J. S. Bach (1685-1750), Suíte n. 1 para violoncelo, BWV 1007; dos acordes, só a nota principal; domínio público
+Z:Andreas Scherer, Mutopia n. 517; convertida para ABC pelo LittleRevive e conferida com o MIDI da edição em 2026-12-23
+M:3/4
+L:1/16
+Q:1/4=84
+%%license CC0-1.0
+%%tags classicos bach barroco violoncelo suite danca
+K:G clef=bass
+G,2 | G,2D,2 G,,2B,C DCB,A, | B,2D,2 G,,2G,A, B,2G,2 | E,2C,2 C,,2A,B, CB,A,G, |
+F,2D,2 D,,2D,E, F,G,A,B, | CB,CA, CB,CA, D,CB,A, | B,A,B,G, B,A,B,G, C,B,A,G, |
+F,A,DD, G,2B,,2 D,,2F,2 | G,6B,A, G,F,E,D, | E2^C2 A,2B,C DF,E,D, |
+A,,2D2 ^C2B,A, DA,B,F, | G,F,G,E, G,F,G,E, A,,G,F,E, | F,E,F,D, F,E,F,D, G,,F,E,D, |
+D^CB,A, D2CB, A,G,F,E, | D,E,D,F, D,E,D,G, D,E,D,A, | D,E,D,B, D,E,D,^C D,E,D,D |
+G,F,E,D, ^C,B,,A,,G, F,3E, | A,G,B,A, G,F,E,D, A,,2^C,2 | D,,8 z2 :|:
+A,2 | A,2F,2 D,2E,F, G,F,E,D, | D2F,2 C,2B,,C, D,C,B,,A,, | B,,G,A,B, CB,A,G, F,2D2 |
+B,2G,2 G,,2B,A, CB,A,G, | A,2F,2 ^D,A,B,C B,A,G,F, | G,2E,2 E,,2G,F, A,G,F,E, |
+=F,E,F,A, F,E,F,A, CB,CA, | ^D4- DCB,A, G,F,A,^D, | G,,2B,2 A,G,F,E, B,,2^D,2 |
+E,,6E,F, G,A,B,C | D2=F,2 B,,2E,F, G,F,E,D, | E,2C,2 C,,2C,D, E,F,G,E, |
+^C,G,A,G, A,G,C,G, C,G,A,G, | C,F,A,F, A,F,C,F, C,F,A,F, | B,,D,E,=F, G,,F,E,D, E,DCB, |
+F,A,B,C D,CB,A, B,2G,,2 | C,,2B,A, CB,A,G, D,2F,2 | G,,A,,G,,B,, G,,A,,G,,C, G,,A,,G,,D, |
+G,,A,,G,,E, G,,A,,G,,F, G,,A,,G,,G, | CB,A,G, F,E,D,C B,3A, | DCDB, DCDB, E,DCB, |
+CB,CA, CB,CA, D,CB,A, | B,A,B,G, C,B,A,G, D,2F,2 | G,8 z2 :|

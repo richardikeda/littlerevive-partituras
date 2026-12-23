@@ -2,6 +2,7 @@
 
 - **Partitura:** [frere-jacques.abc](../partituras/frere-jacques.abc)
 - **Quem compôs:** Tradicional (França)
+- **Nível:** Fácil
 - **De onde vem a música:** Melodia e letra tradicionais francesas, domínio público
 - **Quem escreveu a partitura:** Transcrição LittleRevive, 2026; notas conferidas em 2026-12-22 com a partitura do artigo "Frère Jacques" da Wikipédia (en)
 - **Onde as notas foram conferidas:** https://en.wikipedia.org/w/index.php?oldid=1390410102

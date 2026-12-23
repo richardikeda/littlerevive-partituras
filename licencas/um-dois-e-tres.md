@@ -2,6 +2,7 @@
 
 - **Partitura:** [um-dois-e-tres.abc](../partituras/um-dois-e-tres.abc)
 - **Quem compôs:** Tradicional (Brasil)
+- **Nível:** Fácil
 - **De onde vem a música:** "Cantigas das creanças e do povo", de Alexina de Magalhães Pinto (1911), p. 31; domínio público
 - **Quem escreveu a partitura:** Transcrição LittleRevive, 2026; notas conferidas em 2026-12-23 com a edição de 1911 (Biblioteca Brasiliana Guita e José Mindlin, USP)
 - **Onde as notas foram conferidas:** https://digital.bbm.usp.br/handle/bbm/7999

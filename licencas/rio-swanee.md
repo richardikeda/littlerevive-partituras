@@ -2,6 +2,7 @@
 
 - **Partitura:** [rio-swanee.abc](../partituras/rio-swanee.abc)
 - **Quem compôs:** Stephen Collins Foster
+- **Nível:** Fácil
 - **De onde vem a música:** Stephen Collins Foster (1826-1864), "Old Folks at Home" (1851), primeira parte; domínio público
 - **Quem escreveu a partitura:** Transcrição LittleRevive, 2026; notas conferidas em 2026-12-23 com a partitura n. 1641 do Mutopia Project
 - **Onde as notas foram conferidas:** https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1641
