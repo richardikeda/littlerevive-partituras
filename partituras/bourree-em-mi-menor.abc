@@ -1,0 +1,13 @@
+X:1
+T:Bourrée em Mi menor
+C:Johann Sebastian Bach
+S:Johann Sebastian Bach (1685-1750), Suíte para alaúde BWV 996, voz de cima da primeira parte; domínio público
+Z:Transcrição LittleRevive, 2026; notas conferidas em 2026-12-23 com a partitura n. 1743 do Mutopia Project
+M:4/4
+L:1/8
+Q:1/4=110
+%%license CC0-1.0
+%%tags classicos bach violao barroco
+K:Em
+ef | g2 fe ^d2 ef | B2 ^c^d e2 =d=c | B2 AG F2 GA | BAGF E2 ef |
+g2 fe ^d2 ef | B2 ^c^d e2 =d=c | B2 AG F3 G | G6 :|

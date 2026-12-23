@@ -1,0 +1,14 @@
+X:1
+T:Invenção n. 1 (começo)
+C:Johann Sebastian Bach
+S:Johann Sebastian Bach (1685-1750), Invenção a duas vozes BWV 772, voz de cima, comp. 1 a 7, duas fusas simplificadas; domínio público
+Z:Transcrição LittleRevive, 2026; notas conferidas em 2026-12-23 com a partitura n. 40 do Mutopia Project
+M:4/4
+L:1/16
+Q:1/4=60
+%%license CC0-1.0
+%%tags classicos bach piano
+K:C
+zCDE FDEC G2c2 B2c2 | dGAB cABG d2g2 f2g2 |
+eagf egfa gfed cedf | edcB AcBd cBAG ^FAGB |
+A2D2 c3d BAG^F EGFA | GBAc Bdce dBdg B2AG | G2z2 z4 z8 |]

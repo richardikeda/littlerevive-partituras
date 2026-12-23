@@ -1,0 +1,17 @@
+X:1
+T:O primeiro Natal (The First Noel)
+C:Tradicional (Inglaterra)
+S:Melodia tradicional inglesa, domínio público
+Z:Transcrição LittleRevive, 2026; notas conferidas em 2026-12-23 com a partitura n. 1243 do Mutopia Project
+M:3/4
+L:1/8
+Q:1/4=100
+%%license CC0-1.0
+%%tags natal tradicional
+K:D
+FE | D3 E FG | A4 Bc | d2 c2 B2 | A4 Bc |
+d2 c2 B2 | A2 B2 c2 | d2 A2 G2 | F4 FE |
+D3 E FG | A4 Bc | d2 c2 B2 | A4 Bc |
+d2 c2 B2 | A2 B2 c2 | d2 A2 G2 | F4 FE |
+D3 E FG | A4 dc | B4 B2 | A4 A2 |
+d2 c2 B2 | A2 B2 c2 | d2 A2 G2 | F4 |]
